@@ -1965,11 +1965,21 @@ landscape:
                   vendor: Ada Logics
           - item:
             name: Onam Security
-            description: Multi-cloud CSPM and CNAPP that checks Kubernetes clusters and AWS, Azure, Google Cloud, OCI, Alibaba Cloud and IBM Cloud accounts against per-cloud posture rules, ranks attack paths and maps findings to compliance frameworks.
+            description: Agentless Kubernetes security posture (KSPM) through a read-only cluster role, with CIS Kubernetes Benchmark checks, RBAC analysis linked to cloud IAM and Helm/Kustomize manifest scanning, inside one cloud security platform for AWS, Azure, Google Cloud, OCI, Alibaba Cloud and IBM Cloud.
             homepage_url: https://www.onamsecurity.com/solutions/kubernetes
             logo: onam-security.svg
             twitter: https://x.com/onamsecurity
             crunchbase: https://www.crunchbase.com/organization/onamsecurity
+            second_path:
+              - "AI Native Infra / Governance, Policy and Security"
+            extra:
+              summary_use_case: >-
+                Connect a cluster through a read-only role over the Kubernetes API, find misconfigurations and risky RBAC permissions, see who can reach the cluster through cloud IAM, check Helm charts and manifests before they are deployed, and map findings to the CIS Kubernetes Benchmark and other compliance frameworks.
+              summary_personas: Platform Engineers, Cloud Security Engineers, Compliance Teams
+              summary_tags: KSPM, Kubernetes Security, CIS Kubernetes Benchmark, RBAC, CSPM, CNAPP, Compliance
+              linkedin_url: https://www.linkedin.com/company/onamsecurity
+              youtube_url: https://www.youtube.com/@Onamsecurity
+              blog_url: https://www.onamsecurity.com/resources/blog
           - item:
             name: Open Policy Administration Layer (OPAL)
             description: Policy and data administration, distribution, and real-time updates on top of Policy Agents (OPA, Cedar, ...)
@@ -6009,7 +6019,7 @@ landscape:
             name: WSO2 API Microgateway
             homepage_url: https://wso2.com/api-manager/api-microgateway
             repo_url: https://github.com/wso2/product-microgateway
-            logo: wso2.svg
+            logo: choreo-labs.svg
             crunchbase: https://www.crunchbase.com/organization/wso2
       - subcategory:
         name: Service Mesh
@@ -7535,9 +7545,12 @@ landscape:
             description: Agentregistry is a cloud-native registry for discovering, curating, and deploying MCP servers, agents, and skills across local development and Kubernetes environments.
             homepage_url: https://aregistry.ai
             logo: agentregistry.svg
+            project: sandbox
             repo_url: https://github.com/agentregistry-dev/agentregistry
-            crunchbase: https://www.crunchbase.com/organization/solo-io
+            crunchbase: https://www.crunchbase.com/organization/cloud-native-computing-foundation
             extra:
+              lfx_slug: agentregistry
+              accepted: '2026-09-29'
               summary_personas: Platform Engineers, DevOps Engineers, Developers
               summary_tags: AI, Agentic AI, Cloud Native
               summary_use_case: >-
@@ -9006,25 +9019,25 @@ landscape:
               artwork_url: https://github.com/cncf/artwork/tree/main/projects/opengitops
               dev_stats_url: https://gitopswg.devstats.cncf.io/
           - item:
-            name: OpenChoreo
+            name: OpenRiti (formerly OpenChoreo)
             description: >-
-              A developer platform for Kubernetes that delivers higher-level abstractions with a Backstage-powered portal, CI/CD, GitOps, and built-in observability.
-            homepage_url: https://openchoreo.dev
+              OpenRiti is an open-source, self-hostable internal developer platform to run your apps, infrastructure resources and AI agents on Kubernetes.
+            homepage_url: https://openriti.dev
             project: sandbox
             repo_url: https://github.com/openchoreo/openchoreo
-            project_org: https://github.com/openchoreo
+            project_org: https://github.com/openriti-platform
             url_for_bestpractices: https://www.bestpractices.dev/en/projects/11819
-            logo: openchoreo.svg
-            twitter: https://x.com/openchoreo
+            logo: openriti.svg
+            twitter: https://x.com/openriti
             crunchbase: https://www.crunchbase.com/organization/cloud-native-computing-foundation
             extra:
               lfx_slug: openchoreo
               accepted: '2026-01-06'
               dev_stats_url: https://openchoreo.devstats.cncf.io/
-              artwork_url: https://github.com/cncf/artwork/tree/main/projects/openchoreo
-              linkedin_url: https://www.linkedin.com/company/openchoreo/
-              blog_url: https://openchoreo.dev/blog/
-              slack_url: https://cloud-native.slack.com/messages/openchoreo/
+              artwork_url: https://github.com/cncf/artwork/tree/main/projects/openriti
+              linkedin_url: https://www.linkedin.com/company/openriti-platform
+              blog_url: https://openriti.dev/blog
+              slack_url: https://cloud-native.slack.com/messages/openriti
               clomonitor_name: openchoreo
           - item:
             name: OpenKruise
@@ -9252,7 +9265,7 @@ landscape:
           - item:
             name: Alauda Container Platform (ACP)
             description: A Cloud-Native Application Platform based on Kubernetes
-            homepage_url: http://www.alauda.cn/product/detail/id/364.html
+            homepage_url: https://www.alauda.io/products/acp
             logo: alauda.svg
             crunchbase: https://www.crunchbase.com/organization/alauda
             second_path:
@@ -9979,10 +9992,10 @@ landscape:
             logo: leaseweb.svg
             crunchbase: https://www.crunchbase.com/organization/leaseweb
           - item:
-            name: Linode Kubernetes Engine
-            description: Linode Kubernetes Engine is a fast and simple way to deploy, scale, and manage Kubernetes clusters running on Linode's global infrastructure.
-            homepage_url: https://www.linode.com/products/kubernetes/
-            logo: linode.svg
+            name: Linode Kubernetes Engine (LKE)
+            description: LKE is a fast and simple way to deploy, scale, and manage Kubernetes clusters running on Akamai Cloud's global infrastructure.
+            homepage_url: https://www.akamai.com/products/kubernetes/
+            logo: akamai-cloud.svg
             crunchbase: https://www.crunchbase.com/organization/akamai-technologies
             second_path:
               - "Platform / Certified Kubernetes - AI Platform"
@@ -10485,7 +10498,7 @@ landscape:
             description: Application Platform for Linode Kubernetes Engine (LKE)
             homepage_url: https://apl-docs.net
             repo_url: https://github.com/linode/apl-core
-            logo: akamai.svg
+            logo: akamai-cloud.svg
             crunchbase: https://www.crunchbase.com/organization/akamai-technologies
           - item:
             name: PaaSTA
@@ -13271,6 +13284,11 @@ landscape:
             logo: china-systems.svg
             crunchbase: https://www.crunchbase.com/organization/china-systems
           - item:
+            name: Choreo Labs (KCSP)
+            homepage_url: https://wso2.com/strategic-consulting/cloud-native-strategy/
+            logo: choreo-labs.svg
+            crunchbase: https://www.crunchbase.com/organization/wso2           
+          - item:
             name: Claion (KCSP)
             description: >-
               Claion offers professional consulting on Kubernetes, and also provides cloud migration, implements and operation for Kubernetes environments. We are  developing Cloud Management Platform based on MSA and Kubernetes.
@@ -14305,11 +14323,6 @@ landscape:
             logo: wiit.svg
             crunchbase: https://www.crunchbase.com/organization/myloc-managed-it-ag
           - item:
-            name: WSO2 (KCSP)
-            homepage_url: https://wso2.com/strategic-consulting/cloud-native-strategy/
-            logo: wso2-member.svg
-            crunchbase: https://www.crunchbase.com/organization/wso2
-          - item:
             name: x-cellent (KCSP)
             description: >-
               x-cellent provides feature development and support for Kubernetes on-prem based on metal-stack.io, security audits, cloud adoption and cloud native software development.
@@ -14870,9 +14883,9 @@ landscape:
         name: Gold
         items:
           - item:
-            name: Akamai (member)
-            homepage_url: https://www.akamai.com/
-            logo: akamai.svg
+            name: Akamai Cloud (member)
+            homepage_url: https://www.akamai.com/cloud
+            logo: akamai-cloud.svg
             crunchbase: https://www.crunchbase.com/organization/akamai-technologies
             joined: '2023-01-01'
           - item:
@@ -15418,12 +15431,6 @@ landscape:
             crunchbase: https://www.crunchbase.com/organization/better-stack
             joined: '2025-12-01'
           - item:
-            name: Bindplane (member)
-            homepage_url: https://bindplane.com
-            logo: bindplane.svg
-            crunchbase: https://www.crunchbase.com/organization/blue-medora
-            joined: '2025-09-01'
-          - item:
             name: BlackRock (member)
             homepage_url: https://www.blackrock.com/
             logo: blackrock.svg
@@ -15614,6 +15621,12 @@ landscape:
             logo: chislitel-lab.svg
             crunchbase: https://www.crunchbase.com/organization/chislitel-lab
             joined: '2023-08-01'
+          - item:
+            name: Choreo Labs (member)
+            homepage_url: https://choreolabs.com/
+            logo: choreo-labs.svg
+            crunchbase: https://www.crunchbase.com/organization/wso2
+            joined: '2021-08-01'            
           - item:
             name: Chronosphere (member)
             homepage_url: https://chronosphere.io/
@@ -16216,12 +16229,6 @@ landscape:
             crunchbase: https://www.crunchbase.com/organization/effodio
             joined: '2026-07-01'            
           - item:
-            name: EIDP (member)
-            homepage_url: https://eidp.com
-            logo: eidp.svg
-            crunchbase: https://www.crunchbase.com/organization/eidp
-            joined: '2025-12-01'
-          - item:
             name: Elastic (member)
             homepage_url: https://www.elastic.co
             logo: elastic-member.svg
@@ -16504,12 +16511,6 @@ landscape:
             logo: harness-member.svg
             crunchbase: https://www.crunchbase.com/organization/harness-512d
             joined: '2019-04-01'
-          - item:
-            name: Hatchet (member)
-            homepage_url: https://hatchet.run
-            logo: hatchet.svg
-            crunchbase: https://www.crunchbase.com/organization/hatchet-0f2d
-            joined: '2025-09-01'
           - item:
             name: Hedgehog (member)
             homepage_url: https://hedgehog.cloud
@@ -17374,6 +17375,12 @@ landscape:
             logo: permit.io.svg
             crunchbase: https://www.crunchbase.com/organization/permit-io
             joined: '2022-05-01'
+          - item:
+            name: pganalyze (member)
+            homepage_url: https://pganalyze.com
+            logo: pganalyze.svg
+            crunchbase: https://www.crunchbase.com/organization/pganalyze
+            joined: '2026-12-01'             
           - item:
             name: pgEdge (member)
             homepage_url: https://www.pgedge.com
@@ -18457,12 +18464,6 @@ landscape:
             crunchbase: https://www.crunchbase.com/organization/workos
             joined: '2026-09-01'            
           - item:
-            name: WSO2 (member)
-            homepage_url: https://wso2.com/
-            logo: wso2-member.svg
-            crunchbase: https://www.crunchbase.com/organization/wso2
-            joined: '2021-08-01'
-          - item:
             name: x-cellent (member)
             homepage_url: https://www.x-cellent.com/
             logo: x-cellent.svg
@@ -18775,7 +18776,7 @@ landscape:
             crunchbase: https://www.crunchbase.com/organization/box
             joined: '2018-08-01'
           - item:
-            name: CarGurus (supporter)
+            name: CarGurus (contributor)
             homepage_url: https://www.cargurus.com
             logo: cargurus.svg
             crunchbase: https://www.crunchbase.com/organization/cargurus
@@ -18889,7 +18890,7 @@ landscape:
             crunchbase: https://www.crunchbase.com/organization/die-mobiliar
             joined: '2018-11-01'
           - item:
-            name: LinkedIn (supporter)
+            name: LinkedIn (contributor)
             homepage_url: https://www.linkedin.com
             logo: linkedin.svg
             crunchbase: https://www.crunchbase.com/organization/linkedin
@@ -19025,12 +19026,6 @@ landscape:
             crunchbase: https://www.crunchbase.com/organization/postfinance
             joined: '2018-11-01'
           - item:
-            name: ProSiebenSat.1 (supporter)
-            homepage_url: https://www.karriere.prosiebensat1.com/
-            logo: prosiebensat1.svg
-            crunchbase: https://www.crunchbase.com/organization/prosiebensat1
-            joined: '2020-12-01'
-          - item:
             name: Reddit (supporter)
             homepage_url: https://www.reddit.com/
             logo: reddit-supporter.svg
@@ -19147,7 +19142,7 @@ landscape:
             crunchbase: https://www.crunchbase.com/organization/wehkamp
             joined: '2024-04-01'
           - item:
-            name: Yahoo (supporter)
+            name: Yahoo (contributor)
             homepage_url: https://www.yahoo.com/
             logo: yahoo.svg
             crunchbase: https://www.crunchbase.com/organization/yahoo
@@ -20367,7 +20362,7 @@ landscape:
           - item:
             name: KAITO
             description: Kubernetes AI Toolchain Operator (KAITO) simplifies LLM inference, tuning, and RAG workloads on Kubernetes.
-            homepage_url: https://kaito-project.netlify.app/
+            homepage_url: https://kaito-project.github.io/kaito/docs/
             project: sandbox
             repo_url: https://github.com/kaito-project/kaito
             logo: kaito.svg

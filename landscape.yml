@@ -20122,6 +20122,12 @@ landscape:
             repo_url: https://github.com/guardrails-ai/guardrails
             logo: guardrailsai.svg
           - item:
+            name: kube-belay
+            description: A seat belt for AI agents working on Kubernetes. A local proxy that dry-runs every write on the API server, explains in plain words what it would break, and waits for your approval.
+            homepage_url: https://zhukovskyi.space/tools/kube-belay/
+            repo_url: https://github.com/andronaft/kube-belay
+            logo: kube-belay.svg
+          - item:
             name: LLM Guard
             description: The Security Toolkit for LLM Interactions
             homepage_url: https://protectai.github.io/llm-guard/
@@ -20931,6 +20937,12 @@ landscape:
       - subcategory:
         name: Governance, Policy and Security
         items:
+          - item:
+            name: K8s Guardian
+            description: Kubernetes guardrails that know your cluster. Checks manifests, Helm charts and Kustomize overlays against the real target cluster and can safely fix them. CLI, kubectl plugin, GitHub Action and MCP server.
+            homepage_url: https://zhukovskyi.space/tools/k8s-guardian/
+            repo_url: https://github.com/andronaft/k8s-guardian
+            logo: k8s-guardian.svg
           - item:
             name: Kyverno-JSON
             description: "Use Kyverno's powerful, declarative, low-code policies to validate any runtime or configuration data that can be converted to JSON."

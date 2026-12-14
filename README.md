@@ -10,6 +10,8 @@ This repository contains the data files and images required to generate the [CNC
 
 To add a new entry to the landscape, please open a pull request to add it in alphabetical order to the [landscape.yml](landscape.yml) file. The logo must be added to the `hosted_logos` directory (in SVG format) and referenced from the `logo` field.
 
+For a comprehensive guide, please refer to the [Sandbox Addition Workflow Guide](docs/sandbox-addition.md).
+
 Before submitting a new entry it is important to review the following guidelines:
 
 * [Cloud native](https://github.com/cncf/toc/blob/main/DEFINITION.md) projects with at least 300 GitHub stars that clearly fit in an existing category are generally included. Put the project in the single category where it best fits.

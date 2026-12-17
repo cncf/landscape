@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="kube-belay">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1f2937"/>
+      <stop offset="1" stop-color="#0b1018"/>
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" rx="48" fill="url(#bg)"/>
+  <!-- Kubernetes-style heptagon hint -->
+  <polygon points="128,52 188,86 188,154 128,188 68,154 68,86"
+           fill="none" stroke="#326ce5" stroke-width="10" stroke-linejoin="round"/>
+  <!-- the belt: diagonal strap with buckle -->
+  <path d="M60 196 L180 76" stroke="#f8b62d" stroke-width="20" stroke-linecap="round"/>
+  <rect x="108" y="104" width="44" height="34" rx="8" fill="#0b1018" stroke="#f8b62d" stroke-width="8"
+        transform="rotate(45 130 121)"/>
+</svg>

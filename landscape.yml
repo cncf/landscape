@@ -1479,6 +1479,19 @@ landscape:
               summary_integrations: AWS Secrets Manager, HashiCorp Vault, Google Secrets Manager, Azure Key Vault, IBM Cloud Secrets Manager, Akeyless, CyberArk Conjur, 1Password, Oracle Vault, Doppler, Keeper Security, Scaleway Secret Manager
               artwork_url: https://github.com/cncf/artwork/tree/main/projects/external-secrets-operator
           - item:
+            name: EyalSec
+            description: >-
+              es-python, the best Python security product, follows untrusted
+              input to the SQL query, shell command or file path that uses it.
+              Report each flow, or stop it.
+            homepage_url: https://eyalsec.com/
+            logo: eyalsec.svg
+            crunchbase: https://www.crunchbase.com/organization/eyalsec
+            twitter: https://twitter.com/eyalsec
+            extra:
+              documentation_url: https://eyalsec.com/docs
+              linkedin_url: https://www.linkedin.com/company/eyalsec/
+          - item:
             name: Fairwinds Insights
             homepage_url: https://fairwinds.com/insights
             logo: fairwinds-insights.svg
@@ -2020,7 +2033,7 @@ landscape:
             crunchbase: https://www.crunchbase.com/organization/cloud-native-computing-foundation
             allow_duplicate_repo: true
             second_path:
-              - "Serverless / Embedded Functions"
+              - "Wasm / Embedded Functions"
             description: An open source, general-purpose policy engine
             extra:
               lfx_slug: openpolicyagent
@@ -6435,6 +6448,33 @@ landscape:
             twitter: https://twitter.com/xtdb_com
             crunchbase: https://www.crunchbase.com/organization/juxt-8452
           - item:
+            name: Databasus
+            description: >-
+              Databasus is an open-source PostgreSQL backup tool with Point-In-Time-Recovery
+              and restore verification
+            homepage_url: https://databasus.com/
+            repo_url: https://github.com/databasus/databasus
+            logo: databasus.svg
+            twitter: https://x.com/databasus
+            extra:
+              documentation_url: https://databasus.com/installation/
+              linkedin_url: https://www.linkedin.com/company/databasus/
+              other_links:
+                - name: "Maintainer: Rostislav Dugin"
+                  url: https://rostislav-dugin.com/
+              summary_personas: DBAs, Developers, DevOps Engineers, SREs
+              summary_tags: PostgreSQL, backup, PITR, restore verification, disaster recovery, self-hosted, S3, Kubernetes
+              summary_use_case: >-
+                Manage PostgreSQL disaster recovery through a web UI with a focus on low
+                RPO/RTO. Schedule full and incremental backups, recover to a chosen point
+                in time and verify that backups can be restored. Manage retention,
+                encryption and notifications in the same interface.
+              summary_business_use_case: >-
+                Keep backup copies in independent locations to recover databases after
+                losing a server, storage destination or cloud. Use workspaces and
+                role-based access to manage team permissions. Track activity in audit logs.
+              summary_integrations: PostgreSQL, S3-compatible storage, Azure Blob Storage, Kubernetes
+          - item:
             name: Databend
             description: >-
               Databend is a modern Elasticity and Performance cloud data warehouse, activate your object storage for real-time analytics.  Databend Serverless at https://app.databend.com/
@@ -7719,6 +7759,7 @@ landscape:
             second_path:
               - "Wasm / Embedded Functions"
               - "Serverless / Framework"
+            description: Dapr is a portable runtime for building distributed applications across cloud and edge, combining event-driven architecture with workflow orchestration.
             extra:
               lfx_slug: dapr
               accepted: '2021-11-09'
@@ -9558,6 +9599,14 @@ landscape:
             homepage_url: https://www.openmaru.io
             logo: msap.ai.svg
             crunchbase: https://www.crunchbase.com/organization/openmaru
+          - item:
+            name: MyKube Distribution
+            description: >-
+              A hardened Kubernetes distribution based on RKE2 (CIS profile, SELinux, audit log, etcd snapshots), installed on Rocky Linux from a single bastion host with an
+              interactive script and Ansible.
+            homepage_url: https://mykube.axbase.co.kr
+            logo: mykube.svg
+            crunchbase: https://www.crunchbase.com/organization/onpoom
           - item:
             name: Nutanix Kubernetes Platform (NKP)
             description: >-
@@ -12497,21 +12546,21 @@ landscape:
             extra:
               linkedin_url: https://www.linkedin.com/company/okahu
               youtube_url: https://www.youtube.com/@OkahuAI
-              documentation_ul: https://docs.okahu.ai
+              documentation_url: https://docs.okahu.ai
               summary_integrations: OpenTelemetry, Prometheus, Fluentd, Monocle
               summary_tags: cloud, observability
           - item:
             name: Oodle AI
             description: >-
-              AI-native observability platform for infrastructure, applications and AI agents.
-              Compatible with OpenTelemetry, drop-in replacement for Prometheus, Grafana, Elasticsearch.
+              Oodle is observability built for agents. Logs, metrics, traces and agent traces in one platform.
             homepage_url: 'https://oodle.ai'
             logo: oodle.svg
+            twitter: https://x.com/oodleai
             crunchbase: 'https://www.crunchbase.com/organization/oodle-ai'
             second_path:
               - "AI Native Infra / Observability"
             extra:
-              blog_url: https://blog.oodle.ai
+              blog_url: https://www.oodle.ai/blog
               documentation_url: https://docs.oodle.ai
               linkedin_url: https://www.linkedin.com/company/oodle-ai
               youtube_url: https://www.youtube.com/@Oodle-AI
@@ -15311,6 +15360,12 @@ landscape:
             crunchbase: https://www.crunchbase.com/organization/archestra-ai
             joined: '2025-08-01'
           - item:
+            name: Arcois (member)
+            homepage_url: https://arcois.com
+            logo: arcois.svg
+            crunchbase: https://www.crunchbase.com/organization/arcois
+            joined: '2026-12-01'            
+          - item:
             name: Arm (member)
             homepage_url: https://www.arm.com/zh-TW
             logo: arm-member.svg
@@ -16782,6 +16837,12 @@ landscape:
             crunchbase: https://www.crunchbase.com/organization/kedify
             joined: '2025-01-01'
           - item:
+            name: Kestra (member)
+            homepage_url: https://kestra.io
+            logo: kestra.svg
+            crunchbase: https://www.crunchbase.com/organization/kestra
+            joined: '2026-12-01'             
+          - item:
             name: Keyfactor (member)
             homepage_url: https://www.keyfactor.com/
             logo: keyfactor.svg
@@ -17106,13 +17167,7 @@ landscape:
             logo: morgan-stanley-member.svg
             enduser: true
             crunchbase: https://www.crunchbase.com/organization/morgan-stanley
-            joined: '2017-06-01'
-          - item:
-            name: mydecisive.ai (member)
-            homepage_url: https://www.mydecisive.ai
-            logo: mydecisive.ai.svg
-            crunchbase: https://www.crunchbase.com/organization/mydecisive
-            joined: '2026-09-01'             
+            joined: '2017-06-01'             
           - item:
             name: MyFitnessPal (member)
             homepage_url: https://www.myfitnesspal.com/
@@ -17746,6 +17801,12 @@ landscape:
             enduser: true
             crunchbase: https://www.crunchbase.com/organization/raytheon
             joined: '2021-04-01'
+          - item:
+            name: Runpod (member)
+            homepage_url: https://www.runpod.io
+            logo: runpod.svg
+            crunchbase: https://www.crunchbase.com/organization/Runpod
+            joined: '2026-12-01'             
           - item:
             name: RunWhen (member)
             homepage_url: https://www.runwhen.com
@@ -20954,12 +21015,6 @@ landscape:
             crunchbase: https://www.crunchbase.com/organization/cloud-native-computing-foundation
             allow_duplicate_repo: true
           - item:
-            name: Kgateway
-            description: An Envoy-powered, Kubernetes-native API Gateway that integrates Kubernetes Gateway API with a control plane for API connectivity in any cloud environment.
-            repo_url: https://github.com/kgateway-dev/kgateway
-            logo: kgateway.svg
-            homepage_url: https://kgateway.dev/
-          - item:
             name: MCP Gateway Registry
             description: Enterprise-ready MCP Gateway & Registry that centralizes AI development tools with secure OAuth authentication, dynamic tool discovery, and unified access for both autonomous AI agents and AI coding assistants. Transform scattered MCP server chaos into governed, auditable tool access with Keycloak/Entra integration.
             homepage_url: https://agentic-community.github.io/mcp-gateway-registry/
@@ -21064,7 +21119,7 @@ landscape:
             extra:
               linkedin_url: https://www.linkedin.com/company/okahu
               youtube_url: https://www.youtube.com/@OkahuAI
-              documentation_ul: https://docs.okahu.ai
+              documentation_url: https://docs.okahu.ai
               summary_integrations: OpenTelemetry, Prometheus, Fluentd, Monocle
               summary_tags: cloud, observability
           - item:
